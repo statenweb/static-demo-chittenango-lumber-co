@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chittenango Lumber Co. | Home</title>
+    <meta name="description" content="Chittenango Lumber Co. is a family owned and operated business serving Central New York Region since 1952. We are known for our fast-friendly service.">
+    <link rel="stylesheet" href="./output.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .font-heading { font-family: "Merriweather", serif; }
+        .font-body { font-family: "Open Sans", sans-serif; }
+        body { font-family: "Open Sans", sans-serif; }
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg relative z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0">
+                    <img class="h-12 w-auto" src="logo.png" alt="Chittenango Lumber Co.">
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="text-gray-900 hover:text-primary font-body font-semibold px-3 py-2 transition-colors">Home</a>
+                        <a href="#products" class="text-gray-700 hover:text-primary font-body px-3 py-2 transition-colors">Products</a>
+                        <a href="#services" class="text-gray-700 hover:text-primary font-body px-3 py-2 transition-colors">Services</a>
+                        <a href="#about" class="text-gray-700 hover:text-primary font-body px-3 py-2 transition-colors">About</a>
+                        <a href="#contact" class="text-gray-700 hover:text-primary font-body px-3 py-2 transition-colors">Contact</a>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" type="button" class="bg-gray-900 inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white" aria-label="Open main menu">
+                        <span class="sr-only">Open main menu</span>
+                        <i class="fas fa-bars h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="text-gray-900 hover:text-primary font-body block px-3 py-2 text-base font-medium">Home</a>
+                <a href="#products" class="text-gray-700 hover:text-primary font-body block px-3 py-2 text-base font-medium">Products</a>
+                <a href="#services" class="text-gray-700 hover:text-primary font-body block px-3 py-2 text-base font-medium">Services</a>
+                <a href="#about" class="text-gray-700 hover:text-primary font-body block px-3 py-2 text-base font-medium">About</a>
+                <a href="#contact" class="text-gray-700 hover:text-primary font-body block px-3 py-2 text-base font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Asymmetric Floating Card -->
+    <section id="home" class="relative min-h-screen flex items-center bg-gradient-to-br from-gray-50 to-gray-100">
+        <!-- Background Image -->
+        <div class="absolute inset-0">
+            <img src="hero-v3.jpg" alt="Lumber yard" class="w-full h-full object-cover opacity-20">
+            <div class="absolute inset-0 bg-gradient-to-r from-white via-white/95 to-white/80"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <!-- Main Content - Offset Left -->
+                <div class="lg:col-span-7 lg:col-start-1">
+                    <div class="max-w-2xl">
+                        <h1 class="font-heading text-5xl sm:text-6xl lg:text-7xl font-bold text-gray-900 leading-tight">
+                            Goods of the
+                            <span class="text-primary block">Woods</span>
+                        </h1>
+                        <p class="mt-6 text-xl text-gray-700 font-body leading-relaxed">
+                            Family owned and operated business serving Central New York Region since 1952. 
+                            We are known for our fast-friendly service and quality lumber products.
+                        </p>
+                        <div class="mt-10 flex flex-col sm:flex-row gap-4">
+                            <a href="#products" class="inline-flex items-center justify-center px-8 py-4 border border-transparent text-lg font-semibold rounded-lg text-white bg-primary hover:bg-primary/90 transition-colors shadow-lg">
+                                Browse Products
+                                <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                            <a href="#contact" class="inline-flex items-center justify-center px-8 py-4 border-2 border-gray-900 text-lg font-semibold rounded-lg text-gray-900 bg-white hover:bg-gray-50 transition-colors">
+                                Get Quote
+                                <i class="fas fa-calculator ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Card - Offset Right -->
+                <div class="lg:col-span-4 lg:col-start-9">
+                    <div class="bg-white rounded-2xl shadow-2xl p-8 transform rotate-2 hover:rotate-0 transition-transform duration-500">
+                        <div class="text-center">
+                            <div class="inline-flex items-center justify-center w-16 h-16 bg-primary rounded-full mb-6">
+                                <i class="fas fa-tree text-white text-2xl"></i>
+                            </div>
+                            <h3 class="font-heading text-2xl font-bold text-gray-900 mb-4">Since 1952</h3>
+                            <p class="text-gray-700 font-body mb-6">
+                                Over 70 years of trusted service to the Central New York community.
+                            </p>
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between text-sm">
+                                    <span class="text-gray-600">Experience</span>
+                                    <span class="font-semibold text-gray-900">70+ Years</span>
+                                </div>
+                                <div class="flex items-center justify-between text-sm">
+                                    <span class="text-gray-600">Family Owned</span>
+                                    <span class="font-semibold text-primary">✓</span>
+                                </div>
+                                <div class="flex items-center justify-between text-sm">
+                                    <span class="text-gray-600">Local Service</span>
+                                    <span class="font-semibold text-primary">✓</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative Elements -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2">
+            <div class="flex flex-col items-center">
+                <span class="text-gray-600 text-sm font-body mb-2">Scroll to explore</span>
+                <div class="animate-bounce">
+                    <i class="fas fa-chevron-down text-gray-600"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section - Interactive Dashboard Preview -->
+    <section id="products" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl font-bold text-white mb-4">Quality Materials & Service</h2>
+                <p class="text-xl text-gray-300 font-body max-w-2xl mx-auto">
+                    Everything you need for your building project, backed by decades of expertise
+                </p>
+            </div>
+
+            <div class="relative">
+                <!-- Main Dashboard/Preview Area -->
+                <div class="bg-white rounded-xl shadow-2xl p-8 relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-primary via-secondary to-accent"></div>
+                    
+                    <!-- Mock Interface Header -->
+                    <div class="flex items-center justify-between mb-8">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center">
+                                <i class="fas fa-hammer text-white text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading text-xl font-bold text-gray-900">Product Catalog</h3>
+                                <p class="text-gray-600 font-body text-sm">Quality lumber & building materials</p>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-sm text-gray-600">Serving Central NY</p>
+                            <p class="font-semibold text-gray-900">70+ Years Strong</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature Grid with Callouts -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+                        <!-- Feature 1 -->
+                        <div class="relative group">
+                            <div class="bg-gray-50 rounded-lg p-6 h-full border-2 border-transparent group-hover:border-primary transition-colors">
+                                <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                                    <i class="fas fa-tree text-primary text-xl"></i>
+                                </div>
+                                <h4 class="font-heading text-lg font-bold text-gray-900 mb-2">Premium Lumber</h4>
+                                <p class="text-gray-700 font-body text-sm mb-4">
+                                    High-quality wood products for all your construction needs
+                                </p>
+                                <div class="flex items-center text-sm text-primary font-semibold">
+                                    <span>View Products</span>
+                                    <i class="fas fa-arrow-right ml-2"></i>
+                                </div>
+                            </div>
+                            <!-- Callout -->
+                            <div class="absolute -top-3 -right-3 bg-secondary text-white px-3 py-1 rounded-full text-xs font-semibold">
+                                Popular
+                            </div>
+                        </div>
+
+                        <!-- Feature 2 -->
+                        <div class="relative group">
+                            <div class="bg-gray-50 rounded-lg p-6 h-full border-2 border-transparent group-hover:border-primary transition-colors">
+                                <div class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center mb-4">
+                                    <i class="fas fa-tools text-secondary text-xl"></i>
+                                </div>
+                                <h4 class="font-heading text-lg font-bold text-gray-900 mb-2">Building Materials</h4>
+                                <p class="text-gray-700 font-body text-sm mb-4">
+                                    Complete selection of construction and building supplies
+                                </p>
+                                <div class="flex items-center text-sm text-primary font-semibold">
+                                    <span>Learn More</span>
+                                    <i class="fas fa-arrow-right ml-2"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Feature 3 -->
+                        <div class="relative group">
+                            <div class="bg-gray-50 rounded-lg p-6 h-full border-2 border-transparent group-hover:border-primary transition-colors">
+                                <div class="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mb-4">
+                                    <i class="fas fa-shipping-fast text-accent text-xl"></i>
+                                </div>
+                                <h4 class="font-heading text-lg font-bold text-gray-900 mb-2">Fast Service</h4>
+                                <p class="text-gray-700 font-body text-sm mb-4">
+                                    Quick turnaround and friendly customer service since 1952
+                                </p>
+                                <div class="flex items-center text-sm text-primary font-semibold">
+                                    <span>Contact Us</span>
+                                    <i class="fas fa-arrow-right ml-2"></i>
+                                </div>
+                            </div>
+                            <!-- Annotation -->
+                            <div class="absolute -bottom-2 left-4 bg-gray-900 text-white px-2 py-1 rounded text-xs">
+                                Fast & Friendly
+                            </div>
+                        </div>
+
+                        <!-- Feature 4 -->
+                        <div class="relative group">
+                            <div class="bg-gray-50 rounded-lg p-6 h-full border-2 border-transparent group-hover:border-primary transition-colors">
+                                <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                                    <i class="fas fa-handshake text-primary text-xl"></i>
+                                </div>
+                                <h4 class="font-heading text-lg font-bold text-gray-900 mb-2">Family Owned</h4>
+                                <p class="text-gray-700 font-body text-sm mb-4">
+                                    Three generations of trusted service to Central New York
+                                </p>
+                                <div class="flex items-center text-sm text-primary font-semibold">
+                                    <span>Our Story</span>
+                                    <i class="fas fa-arrow-right ml-2"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Elements -->
+                    <div class="mt-8 flex items-center justify-between">
+                        <div class="flex items-center space-x-4">
+                            <div class="flex space-x-2">
+                                <div class="w-3 h-3 bg-primary rounded-full"></div>
+                                <div class="w-3 h-3 bg-gray-300 rounded-full"></div>
+                                <div class="w-3 h-3 bg-gray-300 rounded-full"></div>
+                            </div>
+                            <span class="text-sm text-gray-600 font-body">1 of 3 categories</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <button class="p-2 text-gray-400 hover:text-primary transition-colors" aria-label="Previous category">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="p-2 text-gray-400 hover:text-primary transition-colors" aria-label="Next category">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Highlight Callouts -->
+                <div class="absolute -top-6 right-8 bg-accent text-white px-4 py-2 rounded-lg shadow-lg text-sm font-semibold">
+                    <i class="fas fa-star mr-2"></i>
+                    Trusted Since 1952
+                </div>
+                <div class="absolute -bottom-4 left-8 bg-secondary text-white px-4 py-2 rounded-lg shadow-lg text-sm font-semibold">
+                    <i class="fas fa-map-marker-alt mr-2"></i>
+                    Central NY Region
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="font-heading text-4xl font-bold text-gray-900 mb-6">
+                        Building Central New York
+                        <span class="text-primary block">Since 1952</span>
+                    </h2>
+                    <p class="text-lg text-gray-700 font-body mb-6 leading-relaxed">
+                        Chittenango Lumber Co. has been a trusted family business in Central New York for over 70 years. 
+                        Since 1952, we've built our reputation on providing fast, friendly service and quality lumber products to our community.
+                    </p>
+                    <p class="text-gray-700 font-body mb-8 leading-relaxed">
+                        Three generations of our family have served contractors, builders, and homeowners throughout the region, 
+                        always maintaining our commitment to quality materials and personal service that you can count on.
+                    </p>
+                    
+                    <!-- Stats -->
+                    <div class="grid grid-cols-3 gap-8 mb-8">
+                        <div class="text-center">
+                            <div class="font-heading text-3xl font-bold text-primary mb-2">70+</div>
+                            <div class="text-sm text-gray-600 font-body">Years of Service</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="font-heading text-3xl font-bold text-secondary mb-2">3</div>
+                            <div class="text-sm text-gray-600 font-body">Generations</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="font-heading text-3xl font-bold text-accent mb-2">1000+</div>
+                            <div class="text-sm text-gray-600 font-body">Happy Customers</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="bg-white rounded-2xl shadow-xl p-8">
+                        <div class="mb-6">
+                            <h3 class="font-heading text-2xl font-bold text-gray-900 mb-4">Why Choose Us?</h3>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-4">
+                                <div class="flex-shrink-0 w-6 h-6 bg-primary rounded-full flex items-center justify-center">
+                                    <i class="fas fa-check text-white text-xs"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 font-body">Family Owned & Operated</h4>
+                                    <p class="text-gray-700 text-sm font-body">Personal service from people who care about your project</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="flex-shrink-0 w-6 h-6 bg-primary rounded-full flex items-center justify-center">
+                                    <i class="fas fa-check text-white text-xs"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 font-body">Fast & Friendly Service</h4>
+                                    <p class="text-gray-700 text-sm font-body">Quick turnaround without compromising quality</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="flex-shrink-0 w-6 h-6 bg-primary rounded-full flex items-center justify-center">
+                                    <i class="fas fa-check text-white text-xs"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 font-body">Quality Materials</h4>
+                                    <p class="text-gray-700 text-sm font-body">Premium lumber and building supplies you can trust</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="flex-shrink-0 w-6 h-6 bg-primary rounded-full flex items-center justify-center">
+                                    <i class="fas fa-check text-white text-xs"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 font-body">Local Expertise</h4>
+                                    <p class="text-gray-700 text-sm font-body">Deep knowledge of Central New York building needs</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section - Centered Minimal -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+            <!-- Logo -->
+            <div class="mb-8">
+                <img src="logo.png" alt="Chittenango Lumber Co." class="h-16 mx-auto">
+            </div>
+            
+            <!-- Large Heading -->
+            <h2 class="font-heading text-5xl sm:text-6xl font-bold text-gray-900 mb-6">
+                Ready to Build?
+            </h2>
+            
+            <!-- Explanatory Text Block -->
+            <div class="max-w-2xl mx-auto mb-12">
+                <p class="text-xl text-gray-700 font-body leading-relaxed mb-6">
+                    Whether you're a contractor working on a large project or a homeowner tackling a weekend DIY, 
+                    we have the quality materials and expert advice you need.
+                </p>
+                <p class="text-gray-600 font-body">
+                    Call us today or visit our yard to see why Central New York has trusted us for over 70 years.
+                </p>
+            </div>
+            
+            <!-- Single Prominent CTA -->
+            <div class="mb-8">
+                <a href="tel:315-687-6221" class="inline-flex items-center justify-center px-12 py-5 bg-primary text-white font-semibold text-xl rounded-lg hover:bg-primary/90 transition-colors shadow-lg">
+                    <i class="fas fa-phone mr-4 text-2xl"></i>
+                    Call (315) 687-6221
+                </a>
+            </div>
+            
+            <!-- Secondary Action -->
+            <div class="text-center">
+                <p class="text-gray-600 font-body mb-4">or</p>
+                <a href="#contact" class="text-primary font-semibold hover:text-primary/80 transition-colors">
+                    Visit Us Today <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl font-bold text-gray-900 mb-4">Visit Our Lumber Yard</h2>
+                <p class="text-xl text-gray-700 font-body max-w-2xl mx-auto">
+                    Stop by and see our full selection of quality lumber and building materials
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Contact Info -->
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="text-center mb-6">
+                        <div class="inline-flex items-center justify-center w-16 h-16 bg-primary rounded-full mb-4">
+                            <i class="fas fa-phone text-white text-2xl"></i>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold text-gray-900">Call Us</h3>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-2xl font-bold text-primary mb-2">(315) 687-6221</p>
+                        <p class="text-gray-600 font-body">Monday - Friday: 7:00 AM - 5:00 PM</p>
+                        <p class="text-gray-600 font-body">Saturday: 8:00 AM - 4:00 PM</p>
+                    </div>
+                </div>
+
+                <!-- Location -->
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="text-center mb-6">
+                        <div class="inline-flex items-center justify-center w-16 h-16 bg-secondary rounded-full mb-4">
+                            <i class="fas fa-map-marker-alt text-white text-2xl"></i>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold text-gray-900">Location</h3>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-gray-900 font-semibold font-body mb-2">Chittenango, NY</p>
+                        <p class="text-gray-600 font-body mb-4">Serving Central New York Region</p>
+                        <a href="#" class="text-primary font-semibold hover:text-primary/80 transition-colors">
+                            Get Directions <i class="fas fa-external-link-alt ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Services -->
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="text-center mb-6">
+                        <div class="inline-flex items-center justify-center w-16 h-16 bg-accent rounded-full mb-4">
+                            <i class="fas fa-hammer text-white text-2xl"></i>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold text-gray-900">Services</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3"></i>
+                            <span class="text-gray-700 font-body">Quality Lumber</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3"></i>
+                            <span class="text-gray-700 font-body">Building Materials</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3"></i>
+                            <span class="text-gray-700 font-body">Expert Advice</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3"></i>
+                            <span class="text-gray-700 font-body">Fast Service</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Brand-Centric Hero Footer -->
+    <footer class="bg-gray-900 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Large Brand Name -->
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-6xl sm:text-7xl lg:text-8xl font-bold text-white mb-4">
+                    CHITTENANGO
+                </h2>
+                <h3 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-primary mb-6">
+                    LUMBER CO.
+                </h3>
+                <p class="text-2xl text-gray-300 font-body mb-8">Goods of the Woods</p>
+                <div class="w-24 h-1 bg-primary mx-auto"></div>
+            </div>
+
+            <!-- Minimal Supporting Elements -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <!-- Contact -->
+                <div>
+                    <h4 class="font-heading text-xl font-bold mb-4">Contact</h4>
+                    <p class="text-gray-300 font-body mb-2">(315) 687-6221</p>
+                    <p class="text-gray-300 font-body">Chittenango, NY</p>
+                </div>
+
+                <!-- Years of Service -->
+                <div>
+                    <h4 class="font-heading text-xl font-bold mb-4">Established</h4>
+                    <p class="text-primary text-3xl font-bold font-heading mb-2">1952</p>
+                    <p class="text-gray-300 font-body">70+ Years Strong</p>
+                </div>
+
+                <!-- Service Area -->
+                <div>
+                    <h4 class="font-heading text-xl font-bold mb-4">Service Area</h4>
+                    <p class="text-gray-300 font-body mb-2">Central New York</p>
+                    <p class="text-gray-300 font-body">Region</p>
+                </div>
+            </div>
+
+            <!-- Bottom Section -->
+            <div class="border-t border-gray-800 mt-16 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <div class="mb-4 md:mb-0">
+                        <p class="text-gray-400 font-body">
+                            &copy; 2024 Chittenango Lumber Co. All rights reserved.
+                        </p>
+                    </div>
+                    <div class="flex space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="Facebook">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="Instagram">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu JavaScript -->
+    <script>
+        // Mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            if (mobileMenuButton && mobileMenu) {
+                mobileMenuButton.addEventListener('click', function() {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                        // Close mobile menu if open
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            });
+        });
+    </script>
+
+<!-- Version Switcher - Only visible when ?switcher is in URL -->
+<style>
+  .version-switcher-bubble {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 99999;
+    display: none;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  .version-switcher-bubble.active {
+    display: block;
+  }
+
+  /* Toggle button - chat bubble style */
+  .version-toggle-btn {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    position: relative;
+  }
+
+  .version-toggle-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+  }
+
+  .version-toggle-btn:active {
+    transform: scale(0.95);
+  }
+
+  .version-badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    background: #ef4444;
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 600;
+    border: 2px solid white;
+  }
+
+  /* Panel */
+  .version-panel {
+    position: absolute;
+    bottom: 76px;
+    right: 0;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    width: 280px;
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+    pointer-events: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .version-panel.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: all;
+  }
+
+  .version-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .version-panel-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+  }
+
+  .version-panel-close {
+    background: none;
+    border: none;
+    color: #6b7280;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: all 0.2s;
+  }
+
+  .version-panel-close:hover {
+    background: #f3f4f6;
+    color: #1f2937;
+  }
+
+  .version-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+  }
+
+  .version-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .version-btn {
+    padding: 10px;
+    background: #f9fafb;
+    border: 2px solid #e5e7eb;
+    color: #1f2937;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .version-btn:hover {
+    background: #f3f4f6;
+    border-color: #d1d5db;
+    color: #1f2937;
+  }
+
+  .version-btn.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-color: #667eea;
+    color: white;
+  }
+
+  .version-divider {
+    height: 1px;
+    background: #e5e7eb;
+    margin: 16px 0;
+  }
+
+  .copy-url-btn {
+    width: 100%;
+    padding: 10px 16px;
+    background: #10b981;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .copy-url-btn:hover {
+    background: #059669;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+  }
+
+  .copy-url-btn:active {
+    transform: translateY(0);
+  }
+
+  .copy-url-btn.copied {
+    background: #3b82f6;
+  }
+
+  .copy-url-btn svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  /* Mobile responsive */
+  @media (max-width: 640px) {
+    .version-switcher-bubble {
+      bottom: 16px;
+      right: 16px;
+    }
+
+    .version-panel {
+      width: calc(100vw - 32px);
+      right: -8px;
+    }
+
+    .version-toggle-btn {
+      width: 56px;
+      height: 56px;
+      font-size: 18px;
+    }
+  }
+</style>
+
+<div class="version-switcher-bubble" id="versionSwitcher">
+  <!-- Toggle Button -->
+  <button class="version-toggle-btn" id="versionToggleBtn" onclick="toggleVersionPanel()">
+    <span id="currentVersionNum">1</span>
+    <span class="version-badge">3</span>
+  </button>
+
+  <!-- Panel -->
+  <div class="version-panel" id="versionPanel">
+    <div class="version-panel-header">
+      <div class="version-panel-title">Design Versions</div>
+      <button class="version-panel-close" onclick="closeVersionPanel()">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+          <path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="version-label">Select Version</div>
+    <div class="version-buttons">
+      <button class="version-btn" data-version="1" onclick="switchVersion(1)">V1</button>
+      <button class="version-btn" data-version="2" onclick="switchVersion(2)">V2</button>
+      <button class="version-btn" data-version="3" onclick="switchVersion(3)">V3</button>
+    </div>
+
+    <div class="version-divider"></div>
+
+    <button class="copy-url-btn" onclick="copyCurrentURL()" id="copyUrlBtn">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+      </svg>
+      <span id="copyBtnText">Copy URL</span>
+    </button>
+  </div>
+</div>
+
+<script>
+  // Version switcher functionality
+  (function() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const hasSwitcher = urlParams.has('switcher');
+
+    if (hasSwitcher) {
+      // Show switcher bubble
+      const switcher = document.getElementById('versionSwitcher');
+      switcher.classList.add('active');
+
+      // Get current version from URL or filename
+      let currentVersion = parseInt(urlParams.get('v') || '1', 10);
+
+      // Try to detect version from filename or path
+      // Matches both: index-v2.html (local) and /index-v2 or /-v2 (production)
+      const pathMatch = window.location.pathname.match(/-v([123])(?:\.html)?$/);
+      if (pathMatch) {
+        currentVersion = parseInt(pathMatch[1], 10);
+      }
+
+      // Update UI
+      updateActiveButton(currentVersion);
+      updateVersionNumber(currentVersion);
+    }
+
+    function updateActiveButton(version) {
+      document.querySelectorAll('.version-btn').forEach(btn => {
+        btn.classList.remove('active');
+        if (parseInt(btn.dataset.version) === version) {
+          btn.classList.add('active');
+        }
+      });
+    }
+
+    function updateVersionNumber(version) {
+      const numDisplay = document.getElementById('currentVersionNum');
+      if (numDisplay) {
+        numDisplay.textContent = version;
+      }
+    }
+
+    window.toggleVersionPanel = function() {
+      const panel = document.getElementById('versionPanel');
+      panel.classList.toggle('show');
+    };
+
+    window.closeVersionPanel = function() {
+      const panel = document.getElementById('versionPanel');
+      panel.classList.remove('show');
+    };
+
+    window.switchVersion = function(version) {
+      // Close panel
+      closeVersionPanel();
+
+      const currentPath = window.location.pathname;
+      let newPath;
+
+      if (currentPath.endsWith('.html')) {
+        // Already has .html - just swap the version
+        newPath = currentPath.replace(/(-v[123])?\.html$/, `-v${version}.html`);
+      } else if (currentPath.endsWith('/') || currentPath === '') {
+        // Ends with / or empty - add index-vX.html
+        newPath = `${currentPath}index-v${version}.html`;
+      } else {
+        // No extension, no trailing slash - add -vX.html
+        newPath = `${currentPath}-v${version}.html`;
+      }
+
+      // Preserve query parameters
+      const url = new URL(window.location);
+      url.pathname = newPath;
+      window.location.href = url.toString();
+    };
+
+    window.copyCurrentURL = function() {
+      // Get current page URL and only remove the 'switcher' query parameter
+      const url = new URL(window.location);
+      url.searchParams.delete('switcher');
+
+      // Keep the current filename (with -v1, -v2, -v3) intact
+      const cleanUrl = url.toString();
+
+      // Copy to clipboard
+      navigator.clipboard.writeText(cleanUrl).then(() => {
+        const btn = document.getElementById('copyUrlBtn');
+        const btnText = document.getElementById('copyBtnText');
+
+        // Show success state
+        btn.classList.add('copied');
+        btnText.textContent = 'Copied!';
+
+        // Reset after 2 seconds
+        setTimeout(() => {
+          btn.classList.remove('copied');
+          btnText.textContent = 'Copy URL';
+        }, 2000);
+      }).catch(err => {
+        console.error('Failed to copy URL:', err);
+        alert('Failed to copy URL to clipboard');
+      });
+    };
+
+    // Close panel when clicking outside
+    document.addEventListener('click', function(e) {
+      const panel = document.getElementById('versionPanel');
+      const toggleBtn = document.getElementById('versionToggleBtn');
+
+      if (panel && toggleBtn &&
+          !panel.contains(e.target) &&
+          !toggleBtn.contains(e.target) &&
+          panel.classList.contains('show')) {
+        closeVersionPanel();
+      }
+    });
+  })();
+</script>
+
+<script>
+  // Set current year in copyright footer
+  (function() {
+    const currentYear = new Date().getFullYear();
+    
+    // Function to replace copyright years in text
+    function updateCopyrightYear(text) {
+      // Match common copyright patterns: © 2024, Copyright © 2024, &copy; 2024, etc.
+      return text.replace(/(©|&copy;|Copyright\s+(©|&copy;))\s*\d{4}/gi, function(match) {
+        return match.replace(/\d{4}/, currentYear);
+      }).replace(/\d{4}\s+(©|&copy;)/g, currentYear + ' $1');
+    }
+    
+    // Update footer copyright year
+    const footer = document.querySelector('footer');
+    if (footer) {
+      // Update text content of footer
+      const walker = document.createTreeWalker(
+        footer,
+        NodeFilter.SHOW_TEXT,
+        null,
+        false
+      );
+      
+      let node;
+      while (node = walker.nextNode()) {
+        if (node.textContent.trim()) {
+          const updated = updateCopyrightYear(node.textContent);
+          if (updated !== node.textContent) {
+            node.textContent = updated;
+          }
+        }
+      }
+      
+      // Also update innerHTML for any HTML entities
+      const originalHTML = footer.innerHTML;
+      const updatedHTML = updateCopyrightYear(originalHTML);
+      if (updatedHTML !== originalHTML) {
+        footer.innerHTML = updatedHTML;
+      }
+    }
+    
+    // Also check for copyright in any element with class containing 'copyright' or 'footer'
+    document.querySelectorAll('[class*="copyright"], [class*="footer"]').forEach(function(el) {
+      if (el.textContent && (el.textContent.includes('©') || el.textContent.includes('Copyright'))) {
+        const updated = updateCopyrightYear(el.textContent);
+        if (updated !== el.textContent) {
+          el.textContent = updated;
+        }
+      }
+    });
+  })();
+</script>
+<script>
+  // Axe accessibility checker - add ?axe to URL to run
+  (function() {
+    if (!window.location.search.includes('axe')) return;
+
+    // Store results for copy function
+    window.axeResults = null;
+
+    // Copy results to clipboard
+    window.copyAxeResults = function() {
+      if (!window.axeResults) return;
+
+      const results = window.axeResults;
+      const violations = results.violations || [];
+      const passes = results.passes || [];
+      const url = window.location.href.replace('?axe', '').replace('&axe', '');
+
+      let text = '# Accessibility Report\n';
+      text += 'URL: ' + url + '\n';
+      text += 'Date: ' + new Date().toISOString() + '\n';
+      text += 'Standard: WCAG 2.2 AA\n\n';
+
+      text += '## Summary\n';
+      text += '- Violations: ' + violations.length + '\n';
+      text += '- Passes: ' + passes.length + '\n\n';
+
+      if (violations.length > 0) {
+        text += '## Violations\n\n';
+        violations.forEach(function(v, i) {
+          text += '### ' + (i+1) + '. ' + v.id + ' [' + v.impact.toUpperCase() + ']\n';
+          text += v.help + '\n';
+          text += 'More info: ' + v.helpUrl + '\n\n';
+          text += 'Affected elements (' + v.nodes.length + '):\n';
+          v.nodes.forEach(function(node, j) {
+            text += '  ' + (j+1) + '. ' + node.html.substring(0, 150).replace(/\n/g, ' ') + '\n';
+            if (node.failureSummary) {
+              text += '     Fix: ' + node.failureSummary.split('\n')[0] + '\n';
+            }
+          });
+          text += '\n';
+        });
+      }
+
+      if (passes.length > 0) {
+        text += '## Passed Checks\n';
+        passes.forEach(function(p) {
+          text += '- ' + p.id + ': ' + p.help + '\n';
+        });
+      }
+
+      navigator.clipboard.writeText(text).then(function() {
+        const btn = document.getElementById('axe-copy-btn');
+        const originalText = btn.innerHTML;
+        btn.innerHTML = '✓ Copied!';
+        btn.style.background = '#22c55e';
+        setTimeout(function() {
+          btn.innerHTML = originalText;
+          btn.style.background = '#3b82f6';
+        }, 2000);
+      }).catch(function(err) {
+        alert('Failed to copy: ' + err.message);
+      });
+    };
+
+    // Load axe-core
+    const script = document.createElement('script');
+    script.src = 'https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.8.3/axe.min.js';
+    script.onload = function() {
+      // Create results panel
+      const panel = document.createElement('div');
+      panel.id = 'axe-panel';
+      panel.style.cssText = 'position:fixed;top:0;right:0;width:400px;max-width:90vw;height:100vh;background:#1a1a2e;color:#eee;font-family:system-ui,sans-serif;font-size:14px;overflow-y:auto;z-index:999999;box-shadow:-4px 0 20px rgba(0,0,0,0.3);';
+
+      panel.innerHTML = '<div style="padding:20px;"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;"><h2 style="margin:0;font-size:18px;">♿ Axe Accessibility Report</h2><button onclick="document.getElementById(\'axe-panel\').remove()" style="background:none;border:none;color:#eee;font-size:24px;cursor:pointer;">×</button></div><button id="axe-copy-btn" onclick="copyAxeResults()" style="width:100%;padding:10px;margin-bottom:16px;background:#3b82f6;color:#fff;border:none;border-radius:6px;cursor:pointer;font-size:14px;font-weight:500;">📋 Copy Report to Clipboard</button><div id="axe-status" style="padding:12px;background:#2d2d44;border-radius:8px;">Running accessibility check...</div><div id="axe-results" style="margin-top:16px;"></div></div>';
+      document.body.appendChild(panel);
+
+      // Run axe
+      axe.run(document, {
+        runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'] }
+      }).then(function(results) {
+        window.axeResults = results;
+        const status = document.getElementById('axe-status');
+        const resultsDiv = document.getElementById('axe-results');
+
+        const violations = results.violations || [];
+        const passes = results.passes || [];
+
+        if (violations.length === 0) {
+          status.innerHTML = '<span style="color:#4ade80;">✅ No WCAG 2.2 AA violations found!</span><br><small style="color:#888;">' + passes.length + ' checks passed</small>';
+        } else {
+          status.innerHTML = '<span style="color:#f87171;">❌ ' + violations.length + ' violation(s) found</span><br><small style="color:#888;">' + passes.length + ' checks passed</small>';
+
+          let html = '';
+          violations.forEach(function(v, i) {
+            const impactColors = { critical: '#dc2626', serious: '#f97316', moderate: '#eab308', minor: '#3b82f6' };
+            const color = impactColors[v.impact] || '#888';
+
+            html += '<div style="background:#2d2d44;border-radius:8px;padding:16px;margin-bottom:12px;border-left:4px solid ' + color + ';">';
+            html += '<div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:8px;">';
+            html += '<strong style="color:#fff;">' + (i+1) + '. ' + v.id + '</strong>';
+            html += '<span style="background:' + color + ';color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;text-transform:uppercase;">' + v.impact + '</span>';
+            html += '</div>';
+            html += '<p style="margin:0 0 8px 0;color:#ccc;">' + v.help + '</p>';
+            html += '<details style="margin-top:8px;"><summary style="cursor:pointer;color:#60a5fa;">View ' + v.nodes.length + ' affected element(s)</summary>';
+            html += '<div style="margin-top:8px;font-size:12px;">';
+            v.nodes.forEach(function(node) {
+              html += '<div style="background:#1a1a2e;padding:8px;border-radius:4px;margin-bottom:4px;overflow-x:auto;">';
+              html += '<code style="color:#f472b6;word-break:break-all;">' + node.html.replace(/</g, '&lt;').replace(/>/g, '&gt;').substring(0, 200) + '</code>';
+              if (node.failureSummary) {
+                html += '<p style="margin:8px 0 0 0;color:#fbbf24;">' + node.failureSummary.replace(/\n/g, '<br>') + '</p>';
+              }
+              html += '</div>';
+            });
+            html += '</div></details>';
+            html += '<a href="' + v.helpUrl + '" target="_blank" style="color:#60a5fa;font-size:12px;">Learn more →</a>';
+            html += '</div>';
+          });
+
+          resultsDiv.innerHTML = html;
+        }
+      }).catch(function(err) {
+        document.getElementById('axe-status').innerHTML = '<span style="color:#f87171;">Error: ' + err.message + '</span>';
+      });
+    };
+    document.head.appendChild(script);
+  })();
+</script>
+<script>
+  // Brand checker - add ?brand to URL to view branding
+  (function() {
+    if (!window.location.search.includes('brand')) return;
+
+    // Brand data embedded at build time
+    const brandData = {
+      colors: {
+        primary: '#9acc32',
+        secondary: '#ad8341',
+        accent: '#3c2826'
+      },
+      fonts: {
+        heading: 'Merriweather',
+        body: 'Open Sans'
+      },
+      logo: 'logo.png',
+      businessName: 'Chittenango Lumber Co. | Home'
+    };
+
+    // Create brand panel
+    const panel = document.createElement('div');
+    panel.id = 'brand-panel';
+    panel.style.cssText = 'position:fixed;top:0;right:0;width:360px;max-width:90vw;height:100vh;background:#1e1e2e;color:#cdd6f4;font-family:system-ui,sans-serif;font-size:14px;overflow-y:auto;z-index:999999;box-shadow:-4px 0 20px rgba(0,0,0,0.4);transform:translateX(100%);transition:transform 0.3s ease;';
+
+    // Show panel with animation
+    setTimeout(() => panel.style.transform = 'translateX(0)', 50);
+
+    let html = '<div style="padding:24px;">';
+
+    // Header
+    html += '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;padding-bottom:16px;border-bottom:1px solid #45475a;">';
+    html += '<h2 style="margin:0;font-size:20px;font-weight:600;color:#cba6f7;">🎨 Brand Guide</h2>';
+    html += '<button onclick="document.getElementById(\'brand-panel\').style.transform=\'translateX(100%)\';setTimeout(()=>document.getElementById(\'brand-panel\').remove(),300)" style="background:none;border:none;color:#cdd6f4;font-size:24px;cursor:pointer;padding:4px 8px;border-radius:4px;transition:background 0.2s;" onmouseover="this.style.background=\'#45475a\'" onmouseout="this.style.background=\'none\'">×</button>';
+    html += '</div>';
+
+    // Business Name
+    html += '<div style="margin-bottom:24px;">';
+    html += '<h3 style="margin:0 0 8px 0;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#a6adc8;">Business</h3>';
+    html += '<div style="font-size:18px;font-weight:600;color:#f5e0dc;">' + brandData.businessName + '</div>';
+    html += '</div>';
+
+    // Logo Section
+    html += '<div style="margin-bottom:24px;">';
+    html += '<h3 style="margin:0 0 12px 0;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#a6adc8;">Logo</h3>';
+    if (brandData.logo) {
+      html += '<div style="background:#313244;border-radius:12px;padding:20px;text-align:center;">';
+      html += '<img src="' + brandData.logo + '" alt="Logo" style="max-width:160px;max-height:80px;object-fit:contain;" onerror="this.parentElement.innerHTML=\'<span style=color:#f38ba8>Logo not found</span>\'">';
+      html += '<div style="margin-top:12px;font-size:12px;color:#a6adc8;font-family:monospace;background:#1e1e2e;padding:6px 10px;border-radius:6px;display:inline-block;">' + brandData.logo + '</div>';
+      html += '</div>';
+    } else {
+      html += '<div style="background:#313244;border-radius:12px;padding:20px;text-align:center;color:#a6adc8;">No logo specified</div>';
+    }
+    html += '</div>';
+
+    // Colors Section
+    html += '<div style="margin-bottom:24px;">';
+    html += '<h3 style="margin:0 0 12px 0;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#a6adc8;">Colors</h3>';
+    html += '<div style="display:flex;flex-direction:column;gap:10px;">';
+
+    Object.entries(brandData.colors).forEach(([name, color]) => {
+      const isDark = parseInt(color.slice(1), 16) < 0x888888;
+      html += '<div style="display:flex;align-items:center;gap:12px;background:#313244;border-radius:10px;padding:12px;">';
+      html += '<div style="width:48px;height:
